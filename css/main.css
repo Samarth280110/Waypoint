@@ -1,0 +1,26 @@
+:root {
+  --bg-main: #2F3E46;
+  --bg-secondary: #354F52;
+  --accent: #52796F;
+  --highlight: #84A98C;
+  --light: #CAD2C5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    linear-gradient(rgba(47, 62, 70, 0.55), rgba(47, 62, 70, 0.55)),
+    url("../assets/images/bg.png") center / cover no-repeat fixed;
+  color: var(--light);
+  font-family: "Poppins", system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}

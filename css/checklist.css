@@ -1,0 +1,221 @@
+.cl-app {
+  width: min(1100px, 94%);
+  margin: 16px auto 40px;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-areas:
+    "side head"
+    "side list";
+  gap: 20px;
+  align-items: start;
+}
+
+.cl-side,
+.cl-head,
+.cl-places {
+  background: rgba(47, 62, 70, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 22px;
+  backdrop-filter: blur(6px);
+}
+
+.cl-side {
+  grid-area: side;
+  align-self: stretch;
+  min-height: 560px;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cl-back {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  color: var(--light);
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.cl-side h3 {
+  margin: 8px 0 2px;
+  padding: 0 10px;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--highlight);
+}
+
+#clTrips {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+.cl-trip {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--light);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cl-trip i {
+  color: var(--highlight);
+  font-size: 1.1rem;
+}
+
+.cl-trip span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cl-trip small {
+  font-size: 0.78rem;
+  opacity: 0.7;
+}
+
+.cl-trip.active {
+  background: rgba(132, 169, 140, 0.3);
+  border-color: rgba(132, 169, 140, 0.5);
+}
+
+.cl-tag {
+  margin-top: auto;
+  padding: 0 10px;
+  font-size: 0.9rem;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+.cl-head {
+  grid-area: head;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px;
+}
+
+.cl-head:empty {
+  display: none;
+}
+
+.cl-info h2 {
+  margin: 10px 0 8px;
+  font-size: 2rem;
+}
+
+.cl-info p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 0.9rem;
+}
+
+.cl-info p i {
+  margin-right: 6px;
+  color: var(--highlight);
+}
+
+.cl-places {
+  grid-area: list;
+  min-width: 0;
+  padding: 20px;
+}
+
+.cl-title {
+  margin-bottom: 14px;
+  font-size: 1.3rem;
+}
+
+.cl-title i {
+  margin-right: 8px;
+  color: var(--highlight);
+}
+
+.cl-add {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.cl-add input {
+  flex: 1;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 10px;
+  background: var(--light);
+  color: var(--bg-main);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.cl-add button {
+  padding: 0 22px;
+  border: none;
+  border-radius: 10px;
+  background: var(--highlight);
+  color: var(--bg-main);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cl-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 55vh;
+  overflow-y: auto;
+}
+
+.cl-point {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 14px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.cl-point.done {
+  background: rgba(132, 169, 140, 0.25);
+}
+
+.cl-point input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--highlight);
+  cursor: pointer;
+}
+
+.cl-thumb {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--accent);
+}
+
+.cl-point span {
+  flex: 1;
+}
+
+.cl-point.done span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
