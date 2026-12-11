@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waypoint | Budget</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/budget.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <header class="navbar-wrap">
+    <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+    <div class="overlay"></div>
+
+    <nav class="navbar">
+      <a href="../index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="dashboard.html" class="nav-link"><i class="fa-solid fa-table-columns"></i> Dashboard</a>
+      <a href="trips.html" class="nav-link"><i class="fa-solid fa-suitcase-rolling"></i> Trips</a>
+      <a href="budget.html" class="nav-link active"><i class="fa-solid fa-wallet"></i> Budget</a>
+      <a href="checklist.html" class="nav-link"><i class="fa-solid fa-list-check"></i> Checklist</a>
+      <a href="explore.html" class="nav-link"><i class="fa-solid fa-compass"></i> Explore</a>
+    </nav>
+
+    <a href="../index.html" class="logo">
+      <i class="fa-solid fa-earth-americas"></i>
+      <span>Waypoint</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="trips-box">
+      <h2>Trip Budgets</h2>
+      <div class="trip-list" id="budgetList"></div>
+    </section>
+  </main>
+  
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/app.js"></script>
+
+  <footer class="site-footer">
+    <a href="../index.html" class="footer-brand">
+      <i class="fa-solid fa-earth-americas"></i> Waypoint
+    </a>
+    <p>Plan less. Explore more.</p>
+    <small>&copy; 2026 Waypoint. All rights reserved.</small>
+  </footer>
+
+  <script src="../js/budget.js"></script>
+
+</body>
+</html>
